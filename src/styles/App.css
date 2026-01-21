@@ -1,0 +1,15 @@
+/* Global Layout Resets to ensure full width */
+#root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ensure no default max-width constraints from Vite templates interfere */
+:root {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
